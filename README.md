@@ -21,14 +21,26 @@ Notes API
 Core Tech Stack
 
 Frontend
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,react)](https://skillicons.dev)
-
+<p align="center">
+	  <a href="https://skillicons.dev">
+		<img src="https://skillicons.dev/icons?i=js,html,css,react)](https://skillicons.dev)
+  </a>
+</p>
+			
 Backend & Database
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
-
+<p align="center">
+	  <a href="https://skillicons.dev">
+		<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
+  </a>
+</p>
+			
 Tools & Cloud
-[![My Skills](https://skillicons.dev/icons?i=git,github,npm,postman,vite,vscode)](https://skillicons.dev)
+<p align="center">
+	  <a href="https://skillicons.dev">
+		<img src="https://skillicons.dev/icons?i=git,github,npm,postman,vite,vscode)](https://skillicons.dev)
+  </a>
+</p>
 
 Connect
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://skillicons.dev)https://x.com/SudhanshuR27795
-[![My Skills](https://skillicons.dev/icons?i=twitter)](https://skillicons.dev)https://www.linkedin.com/in/sudhanshu-rai-90075b2b5
+<img src="https://skillicons.dev/icons?i=linkedin)](https://skillicons.dev)https://x.com/SudhanshuR27795
+<img src="https://skillicons.dev/icons?i=twitter)](https://skillicons.dev)https://www.linkedin.com/in/sudhanshu-rai-90075b2b5
