@@ -6,7 +6,7 @@ I am a Full-Stack MERN Developer based in Mumbai, India, focused on building sca
 • Current Focus: REST API security, backend architecture, and React performance optimization
 • Flagship Project: CollabSpace — Multi-tenant team collaboration platform
 • Status: Open to Software Engineering and Full-Stack Internship opportunities
-• Contact: YOUR_EMAIL@gmail.com
+• Contact: sudhanshurai2709@gmail.com
 </div>
 
 <h2 align="center">Featured Projects</h2>
