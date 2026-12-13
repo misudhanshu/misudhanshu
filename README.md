@@ -1,46 +1,41 @@
-### Hi there, I'm Sudhanshu Rai 👋
+Hi, I'm Sudhanshu Rai
 
-I am a **Full-Stack MERN Developer** based in Mumbai, India, focused on building clean, scalable web applications with real-world architecture.
+I am a Full-Stack MERN Developer based in Mumbai, India, focused on building scalable web applications and secure REST APIs.
+• Current Focus: REST API security, backend architecture, and React performance optimization
+• Flagship Project: CollabSpace — Multi-tenant team collaboration platform
+• Status: Open to Software Engineering and Full-Stack Internship opportunities
+• Contact: YOUR_EMAIL@gmail.com
 
-- 🌱 Currently sharpening system design, REST API security, and React performance
-- 🚀 Featured Build: **[CollabSpace](https://github.com/misudhanshu/CollabSpace)** — a multi-tenant team collaboration platform
-- 💼 Open to **Software Engineering / Full-Stack Internship** opportunities
-- 📫 Reach me at: **sudhanshurai2709@gmail.com**
+Featured Projects
 
----
 
-### 🚀 Featured Project: CollabSpace
-**CollabSpace** is a full-stack workspace and team management application built from scratch using the MERN stack.
+Project	Description	Tech Stack	Links
+CollabSpace
+	Full-stack multi-tenant workspace and team collaboration platform with Role-Based Access Control (RBAC) and JWT authentication.	React, Tailwind CSS, Node.js, Express, MongoDB	Live Demo • https://collab-space-blond-six.vercel.app
+Node.js Auth Service
+	Authentication and media upload backend supporting JWT token flows, Multer file parsing, and Cloudinary storage.	Node.js, Express, MongoDB, JWT, Multer, Cloudinary	Code https://github.com/misudhanshu/nodejs-auth
+Notes API
+	RESTful CRUD backend with user-scoped data isolation, input validation, and structured error handling.	Node.js, Express, MongoDB, REST API	Code https://github.com/misudhanshu/notes-api
 
-- **Key Features:** Multi-tenant workspaces, Role-Based Access Control (RBAC), JWT authentication, and real-time member management.
-- **Tech Stack:** React, Tailwind CSS, Node.js, Express.js, MongoDB.
-- **Links:** [Live Demo](https://collab-space-blond-six.vercel.app/) | [Source Code](https://github.com/misudhanshu/CollabSpace)
 
----
+Core Tech Stack
 
-### 🛠️ Core Tech Stack
+Frontend
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/335e0f42-29de-4950-bbc7-6876cc7f5715" />
 
-**Frontend**
-![React](https://shields.io)
-![JavaScript](https://shields.io)
-![TailwindCSS](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
 
-**Backend & Database**
-![NodeJS](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
-![JWT](https://shields.io)
 
-**Tools & Deployment**
-![Git](https://shields.io)
-![Postman](https://shields.io)
-![Vercel](https://shields.io)
-![Render](https://shields.io)
+Backend & Database
 
----
 
-### 🌐 Connect With Me
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/sudhanshu-rai-90075b2b5/)
-[![X](https://shields.io)](https://x.com/SudhanshuR27795)
+
+Tools & Cloud
+
+
+
+
+
+GitHub Activity
+
+
+Connect
