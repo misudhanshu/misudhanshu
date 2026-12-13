@@ -21,21 +21,14 @@ Notes API
 Core Tech Stack
 
 Frontend
-<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/335e0f42-29de-4950-bbc7-6876cc7f5715" />
-
-
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,react)](https://skillicons.dev)
 
 Backend & Database
-
-
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
 
 Tools & Cloud
-
-
-
-
-
-GitHub Activity
-
+[![My Skills](https://skillicons.dev/icons?i=git,github,npm,postman,vite,vscode)](https://skillicons.dev)
 
 Connect
+[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://skillicons.dev)https://x.com/SudhanshuR27795
+[![My Skills](https://skillicons.dev/icons?i=twitter)](https://skillicons.dev)https://www.linkedin.com/in/sudhanshu-rai-90075b2b5
